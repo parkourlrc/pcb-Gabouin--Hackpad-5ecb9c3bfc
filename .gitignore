@@ -1,0 +1,5 @@
+*.uf2
+*.hex
+*.bin
+.build/
+.DS_Store

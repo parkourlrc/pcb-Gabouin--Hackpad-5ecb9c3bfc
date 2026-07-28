@@ -1,0 +1,9 @@
+#pragma once
+#define I2C_DRIVER I2CD1
+#define I2C1_SDA_PIN GP6
+#define I2C1_SCL_PIN GP7
+#define I2C1_CLOCK_SPEED 100000
+#define OLED_TIMEOUT 0
+#define OLED_BRIGHTNESS 255
+#define OLED_IC OLED_IC_SH1106
+#define OLED_COLUMN_OFFSET 2
